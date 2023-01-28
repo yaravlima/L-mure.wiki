@@ -18,3 +18,4 @@
 <h2>Facts</h2>
 <ul>
 <li>Lemurs have a second tongue called the <em>“sublingua”</em> that is used to remove debris from the tooth comb. The sublingua is smaller than the primary tongue, sits below it and lacks taste buds.</li>
+</body>
